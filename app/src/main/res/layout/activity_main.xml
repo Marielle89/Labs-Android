@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <EditText
+        android:id="@+id/editTextDeparture"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:hint="Пункт відправлення"
+        android:inputType="text"/>
+
+    <EditText
+        android:id="@+id/editTextArrival"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:hint="Пункт прибуття"
+        android:inputType="text"/>
+
+    <RadioGroup
+        android:id="@+id/radioGroupTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/textArriveTime"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center"
+            android:text="Час відправлення:"
+            android:textSize="18sp"/>
+
+        <RadioButton
+            android:id="@+id/radioTime0"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="8:00"/>
+        <RadioButton
+            android:id="@+id/radioTime1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="12:00"/>
+        <RadioButton
+            android:id="@+id/radioTime3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="15:00"/>
+        <RadioButton
+            android:id="@+id/radioTime4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="22:00"/>
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/buttonOK"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="ОК"/>
+
+    <TextView
+        android:id="@+id/textViewResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:gravity="center"
+        android:textSize="18sp"/>
+</LinearLayout>
