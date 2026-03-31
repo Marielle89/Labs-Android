@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/editTextDeparture"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Пункт відправлення"
+        android:inputType="text"/>
+
+    <EditText
+        android:id="@+id/editTextArrival"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="Пункт прибуття"
+        android:inputType="text"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Оберіть час відправлення:"
+        android:textSize="16sp"/>
+
+    <RadioGroup
+        android:id="@+id/radioGroupTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <RadioButton android:id="@+id/radioTime0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="08:00"/>
+        <RadioButton android:id="@+id/radioTime1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="12:00"/>
+        <RadioButton android:id="@+id/radioTime2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="15:00"/>
+        <RadioButton android:id="@+id/radioTime3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="22:00"/>
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/buttonOK"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="ОК"/>
+
+    <Button
+        android:id="@+id/buttonOpenStorage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:text="Переглянути квитки"/>
+</LinearLayout>
